@@ -1,0 +1,82 @@
+body{
+    background: linear-gradient(120deg, #007bff, #00d4ff);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    color: whitesmoke;
+    background-color: #2266fa;
+    margin: 0px;
+    text-align: center;
+    padding: 15px;
+}
+nav a{
+   text-decoration: none;
+   color: white;
+   padding: 15px;
+   transition: 0.3s ease;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+.moi{
+    color: white;
+    text-align: center;
+    padding: 100px;
+    padding-bottom: 120px;
+}
+.mesprojets{
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(1, 162, 216);
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+.mesprojets:hover{
+    transform: scale(1.1);
+}
+.projets{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 60px;
+
+}
+div{
+    margin: 0px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 17px;
+    transition: 0.3s ease;
+}
+div:hover{
+    transform: scale(1.05);
+}
+.contact{
+    text-align: center;
+    margin-top: 50px;
+}
+.cont{
+    color: white;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto;
+    gap: 15px;
+}
+input, textarea, button{
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+button{
+    background: white;    
+    color: #007bff;
+    cursor: pointer;
+}
